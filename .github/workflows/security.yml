@@ -1,0 +1,19 @@
+name: security
+
+on:
+  # Enable manually triggering this workflow via the API or web UI
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+  pull_request:
+  # Daily, so newly published advisories surface without waiting for a push
+  schedule:
+    - cron: "17 5 * * *"
+
+permissions:
+  contents: read
+
+jobs:
+  security:
+    uses: oleiade/ci/.github/workflows/go-security.yml@v1.1.0
