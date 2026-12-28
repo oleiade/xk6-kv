@@ -18,7 +18,7 @@ go test ./kv/store -run TestDiskStore_Get -race
 # Run benchmarks
 go test ./kv/store -bench=. -benchmem -run=^$
 
-# Lint (CI pins golangci-lint v2.13; see .golangci.yml)
+# Lint (CI pins golangci-lint v2.16; see .golangci.yml)
 golangci-lint run
 
 # Vet / build
