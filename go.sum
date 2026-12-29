@@ -35,6 +35,8 @@ github.com/gorilla/websocket v1.5.3 h1:saDtZ6Pbx/0u+bgYQ3q96pZgCzfhKXGPqt7kZ72aN
 github.com/gorilla/websocket v1.5.3/go.mod h1:YR8l580nyteQvAITg2hZ9XVh4b55+EU/adAjf1fMHhE=
 github.com/grafana/sobek v0.0.0-20261125131616-0e687e3d4abf h1:KwV/NnudvhFFymCc0K4tU27GCTKTlpMBH4DXYArvkpc=
 github.com/grafana/sobek v0.0.0-20261125131616-0e687e3d4abf/go.mod h1:1DV4vy4+S+JlM9q7ULwulpzt6wvUAN6pcV7Cgs8cbFg=
+github.com/grafana/sobek v0.0.0-20261214135830-32fe722227d3 h1:iUDbxNwmh2w5TQJQSuP5uaK+xrBxBwz7uWF3n7v5d7Q=
+github.com/grafana/sobek v0.0.0-20261214135830-32fe722227d3/go.mod h1:1DV4vy4+S+JlM9q7ULwulpzt6wvUAN6pcV7Cgs8cbFg=
 github.com/grafana/sobek-webapi-encoding v0.1.0 h1:2qf2pUiI6j33vl2etSE0Id4mfSQ4Jfa0VVfUuSccAkI=
 github.com/grafana/sobek-webapi-encoding v0.1.0/go.mod h1:IegnWm83cyZ8qTnfL6Rivmx7dpMVE+w3CblopwfL/go=
 github.com/grpc-ecosystem/grpc-gateway/v2 v2.34.0 h1:vzlTzzi4tHLa/JQdIE5LeXw6SEX5EVVhq/VPqKHnKOk=

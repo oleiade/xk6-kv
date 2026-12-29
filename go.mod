@@ -3,7 +3,7 @@ module github.com/oleiade/xk6-kv
 go 1.26.0
 
 require (
-	github.com/grafana/sobek v0.0.0-20261125131616-0e687e3d4abf
+	github.com/grafana/sobek v0.0.0-20261214135830-32fe722227d3
 	go.etcd.io/bbolt v1.5.1
 	go.k6.io/k6/v2 v2.4.0
 )
